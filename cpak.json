@@ -4,7 +4,7 @@
   "name": "Steam",
   "description": "Install, update and play games from Steam.",
   "version": "1.0.0.87",
-  "image": "ghcr.io/containerpak/steam@sha256:9a37702ce2e7667f884f7b5299ea1164dd350c4cd65b2b2412286b96b05192c3",
+  "image": "ghcr.io/containerpak/steam@sha256:91bfa9f68e17727850a936780e4b052f1e4608b7015824102ee8952390605fd4",
   "runtime_sources": [
     {
       "name": "steam-launcher_1.0.0.87_amd64.deb",
